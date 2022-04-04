@@ -111,13 +111,13 @@ WEVTUTIL según indica Microsoft, recupera información sobre registros de event
 
 Veamos algunos comandos de cierta utilidad
 
-wevtutil el
+`wevtutil el`
 
 Muestra el nombre de todos los registros.
 
 ![](https://blogger.googleusercontent.com/img/a/AVvXsEhd_oSBktQZ7whm6IdUkf1W7-dVUnweCzqbHKxSQZItPxRJW2xsY1eng9rGdWCQ-yoQMUnFKOum4IAuYgBC9q8fTLU0IycxibVSPOm91CnRvuKboMqvxcA9R1QKkv-aXZPLYKu5QQChQm6gyZZaC3oalFDH4FwiI6NcfiHagBf24riHn55jfF9wn6K1=w400-h329)
 
-wevtutil gli security
+`wevtutil gli security`
 
 Muestra el status y timestamp de los registros (en este caso del fichero de eventos "Security")
 ![](https://blogger.googleusercontent.com/img/a/AVvXsEhpBYwwcyO0twQMxisas1NJINS1F9NGs3Sh009YmO_gjKNWqd7rr42qZrXFS5jPORlqlvzY87cIbmGwLFvYP6UH7bhiBVM1SQI3OvRe6uP7Dq7BqYT2sUJ9BOunK2WxnBOrp5nzzpdGLdH9ZN0_iYZ0SRVMmUlPrQPDKRPpTUFDMiivp1w3ZcqIoU0Q=w400-h181)
@@ -127,7 +127,7 @@ Muestra el status y timestamp de los registros (en este caso del fichero de even
 Con este comando y con un poco de imaginación podemos hacer un script que ante una adquisición de evidencias podamos "firmar" un sello de fechas de tiempo. (no desespere en otra ocasión se lo puedo enseñar)
 
 
-wevtutil qe Security /c:3 /rd:true /f:text
+`wevtutil qe Security /c:3 /rd:true /f:text`
 
 Muestra el contenido de los tres primeros registros (eventos) del fichero Security de forma ascendente en formato texto.
 
