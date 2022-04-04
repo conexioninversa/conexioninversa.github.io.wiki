@@ -53,11 +53,11 @@ También en Windows, podemos usar el Visor de eventos para ver los eventos gener
 
 Esta tabla incluye orientación sobre las herramientas administrativas y los métodos de conexión más comunes:
 
-
+![](https://blogger.googleusercontent.com/img/a/AVvXsEhvVVJ1kn5qSSAwT8gIzlM_ZU2TOaAik5Cy75v6ugzx82xfQKxpV785QNOsihSGJ8TcHMlQ6Jls72d3Tx2WakhwqHYBzHUrxG_Ca9LfjcoaN-bOVv1KoNl38vbeOBHDPzfVI8Oc0F3YmC1xgC1GLQpMUQbx2Jq1NN3dHvAuChfW1jPrR0W6n3jIHYOX=s16000)
 
 Esta tabla incluye los tipos de inicio de sesión más comunes y sus atributos relacionados con el robo de credenciales:
 
-
+![](https://blogger.googleusercontent.com/img/a/AVvXsEicxglY86Z5U1BBLClWy4Lay6ECnTm9GWCgu_n80219sJUx6HscfzaliBswFhzEXwX3YAPgjmdCmqTeEJosbSBnghtYdtNzLy3aRYFz013yrbA2ph5e5FbL-dGVNgYTkr3o3ZSVgeiQErB6yxsiyQMJt3K6cxIHCOx04QH9NGFNOOVTN1jpQFqGU-Qq=s16000)
 
 
 Tipos de inicio de sesión interesantes desde el punto de vista de un análisis:
@@ -115,11 +115,12 @@ wevtutil el
 
 Muestra el nombre de todos los registros.
 
-
+![](https://blogger.googleusercontent.com/img/a/AVvXsEhd_oSBktQZ7whm6IdUkf1W7-dVUnweCzqbHKxSQZItPxRJW2xsY1eng9rGdWCQ-yoQMUnFKOum4IAuYgBC9q8fTLU0IycxibVSPOm91CnRvuKboMqvxcA9R1QKkv-aXZPLYKu5QQChQm6gyZZaC3oalFDH4FwiI6NcfiHagBf24riHn55jfF9wn6K1=w400-h329)
 
 wevtutil gli security
 
 Muestra el status y timestamp de los registros (en este caso del fichero de eventos "Security")
+![](https://blogger.googleusercontent.com/img/a/AVvXsEhpBYwwcyO0twQMxisas1NJINS1F9NGs3Sh009YmO_gjKNWqd7rr42qZrXFS5jPORlqlvzY87cIbmGwLFvYP6UH7bhiBVM1SQI3OvRe6uP7Dq7BqYT2sUJ9BOunK2WxnBOrp5nzzpdGLdH9ZN0_iYZ0SRVMmUlPrQPDKRPpTUFDMiivp1w3ZcqIoU0Q=w400-h181)
 
 ¡¡Alto!! espere un momento y piense...
 
@@ -130,7 +131,7 @@ wevtutil qe Security /c:3 /rd:true /f:text
 
 Muestra el contenido de los tres primeros registros (eventos) del fichero Security de forma ascendente en formato texto.
 
-
+![](https://blogger.googleusercontent.com/img/a/AVvXsEg5vGPNmhKGIwz9lrnXc2sTkeDrUufYvRR2Js4Ux3ZzxXSjfRES6jSG5NMYuUJtKtaaTVTIIl7hIhBZDpJin43KHNhHRh6VENl0CeR1q88GCBmU2s5rBLuvbIRCPlg7HyxuJ9jHpQYEV19F8PFCmMldFEoozDvaGq-41JgZlaa6jiqqmAJTxmIxtsU8=w365-h400)
 
 
 **¿Cómo adquirimos los ficheros de eventos?**
@@ -142,7 +143,7 @@ Aunque en este post no quiero cubrir la adquisición (hay mucha documentación s
 * Parseando con las magnificas herramientas de Zimmerman cómo EVTXCmd
 * Cómo no, también puede hacerlo con wevtutil.
 
-
+![](https://blogger.googleusercontent.com/img/a/AVvXsEg_gC0y5b1WEUN_V35tq3jYNVN-6LZP9yjHqqGb8LLZGBEp8H3Ru6jKRT24GIWnQVg1cXRp2qZH6KKG748m8ixh_snJ1lNSDMfDRpuLsOu4YeJ9ZAYCYVNveYFyiZlzzTsiHyVi-XfYLlGjBuxpGpkFLKrguNMyhCFBqEunJ4wpgKAF-cmEZqkAPkrP=w640-h74)
 
 y otras muchas herramientas más.
 
