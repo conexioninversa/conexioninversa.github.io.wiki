@@ -1,5 +1,3 @@
-# Caza de amenazas en ficheros EVTX (I)
-
 Cuando se produce una intrusión, el actor malicioso utiliza distintas técnicas (Lolbins, scripts, exploits, etc.) con objeto de persistir y ampliar el alcance dentro de los equipos de la victima así como de intentar los siguientes movimientos de forma lateral.
 
 Cada movimiento que hace se registra de forma inequívoca sobre el visor de eventos y en distintos artefactos del sistema operativo (salvo que su ejecución sea exclusivamente en memoria ram) como el propio visor de eventos, shellbags, claves del registro etc.
